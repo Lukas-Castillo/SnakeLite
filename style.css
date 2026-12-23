@@ -1,0 +1,242 @@
+body{
+    margin: 0;
+    background-color: aliceblue;
+    font-family: "Gorditas", serif;
+    overflow: hidden;
+}
+
+#login-div{
+    position: absolute;
+    z-index: 2;
+    background-color: rgba(128, 128, 128, 0.5);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#nameInput {
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-family: "Gorditas", serif;
+    text-align: center;
+}
+
+#canvas{
+    /* background: #f3f3f3 url('assets/bg.png') no-repeat right top;  */
+    background: url('assets/bg3.png') 0% 0% / 100px 100px repeat scroll border-box padding-box transparent;
+    image-rendering: pixelated
+}
+
+#overlay-box{
+    /* background-color: blue; */
+    z-index: 1;
+    display: flex;
+    position: absolute;
+    padding: 20px;
+}
+
+#stats {
+    display: flex;
+    gap: 10px;
+}
+
+#stats > div{
+    padding: 10px 20px;
+    border-radius: 20px;
+    /* border: solid black 2px; */
+}
+
+#scales {
+    background-color: rgb(255, 236, 153);
+}
+
+#speed {
+    background-color: rgb(153, 197, 255);
+}
+
+#vision {
+    background-color: rgb(240, 153, 255);
+}
+
+#dash {
+    background-color: rgb(255, 153, 153);
+}
+
+#notif{
+    position: absolute;
+    width: 100%;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    display: flex;
+}
+
+#notif > li {
+    margin: auto;
+    list-style-type: none;
+    text-align: center;
+}
+
+#notif > li > ul{
+    padding: 0 0;
+    margin: 10px 0px;
+    color: rgb(255, 156, 156);
+    font-size: 20px;
+    animation: notif-flash 0.5s cubic-bezier(0.87, 0, 0.13, 1) ;
+}
+
+.unselectable {
+    -moz-user-select: -moz-none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    pointer-events: none;
+}
+
+#shop{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+
+    width: fit-content;
+}
+
+#shop > div{
+    margin: 5px 0;
+    padding: 0 2px;
+    background-color: rgba(255, 255, 255, 0.473);
+    width: fit-content;
+}
+
+#shop > button{
+    margin: 5px 0;
+    padding: 10px 30px;
+}
+
+button{
+    background-color: white;
+    border: solid black 2px;
+    border-radius: 20px;
+    padding: 10px;
+    font-family: "Gorditas", serif;
+    -moz-user-select: -moz-none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+}
+
+button:hover{
+    background-color: rgb(202, 202, 202);
+}
+
+button:active{
+    background-color: rgb(94, 94, 94);
+}
+
+#controlToggle {
+    margin-top: 10px;
+}
+
+
+@keyframes notif-flash {
+  0% {
+     color: red;
+  }
+  4% {
+    color: red;
+    font-size: 30px;
+  }
+  100% {
+    color: rgb(255, 156, 156);
+    font-size: 20px;
+  }
+}
+
+
+@keyframes flash-red {
+  0% {
+     background-color: rgb(255, 98, 0);
+  }
+  4% {
+    background-color: rgb(222, 104, 0);
+  }
+  100% {
+
+  }
+}
+
+@keyframes flash-green {
+   0% {
+     background-color: rgb(0, 255, 17);
+  }
+  100% {
+
+  } 
+}
+
+@keyframes flash {
+   0% {
+       filter: brightness(150%);
+  }
+  100% {
+
+  } 
+}
+
+#players{
+    z-index: 2;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: rgba(128, 128, 128, 0.3);
+    padding-right: 10px;
+}
+
+#pList{
+    list-style: none;
+}
+
+#pList > ul{
+    display: flex;
+    align-content: center;
+    gap: 10px;
+}
+
+#pList > ul > div{
+    background-color: black;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+}
+
+#dead {
+    position: absolute;
+    z-index: 4;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    text-align: center;
+    background-color: rgba(128, 128, 128, 0.6);
+    gap: 10px;
+}
+
+#dead > button{
+    width: fit-content;
+    margin: 0 auto;
+}
+
+#code{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}

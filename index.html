@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+  <head>
+    <title>SnakeLite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <div id="login-div">
+        <label for="name">Name:</label>
+        <input type="text" id="nameInput" name="name" value="noob67" required>
+        <input type="color" id="colorInput" required>
+        <button onclick="startClient()">Join Room</button>
+        <button onclick="startServer()">Host Room</button>
+    </div>
+
+    <div id="overlay-box">
+        <div id="header">
+            <div id="stats">
+                <div id="scales" class="unselectable">Scales: 10</div>
+                <div id="speed" class="unselectable">Speed: 100</div>
+                <div id="vision" class="unselectable">Vision: 1x</div>
+                <div id="dash" class="unselectable">Dash: 0.10s</div>
+            </div>
+            <button onclick="toggleControl()" id="controlToggle">Keyboard</button>
+            <div id="shop">
+                <div class="unselectable">Shop:</div>
+                <button onclick="shop('speed')">Speed (120)</button>
+                <button onclick="shop('vision')">Vision (100)</button>
+                <button onclick="shop('dash')">Dash (100)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="notif" class="unselectable">
+        <li id="notif-list">
+        </li>
+    </div>
+
+    <div id="players" class="unselectable">
+        <li id="pList">
+            <!-- <ul>
+                100 | Lolkas
+                <div class="pMark"></div>
+            </ul>
+            <ul>
+                100 | Lolkas
+                <div class="pMark"></div>
+            </ul> -->
+        </li>
+    </div>
+
+    <div id="code"></div>
+
+    <div id="dead" style="display: none;">
+        You died!
+        <div id="dead-warning" style="display: none;">Warning! Exiting as the server host exits everyone</div>
+        <button onclick="respawn()">Respawn</button>
+        <button onclick="window.location.reload()">Exit</button>
+    </div>
+
+
+    <canvas id="canvas"></canvas>
+
+    <script src="lib/peerjs/peerjs.min.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
